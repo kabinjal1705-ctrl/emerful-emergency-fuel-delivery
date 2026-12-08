@@ -6,6 +6,9 @@ import bcrypt from "bcryptjs";
 import routes from "./routes.js";
 import { User, FuelPrice } from "./models.js";
 
+import dns from "node:dns";
+
+dns.setServers(["8.8.8.8", "8.8.4.4"]);
 dotenv.config();
 const app = express();
 app.use(cors());
